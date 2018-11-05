@@ -8,6 +8,7 @@
 
 `ISBN-13: 978 1292133898`
 
+Contact: enquiries@pearson.com.
 
 ### Fetch-decode-execute cycle 2 (page 4)
 
