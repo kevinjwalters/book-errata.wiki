@@ -1,17 +1,32 @@
 ## Unofficial errata et corrigenda
 
-[[a test link|test-link]] 
+`Revise OCR GCSE (9 1) Computer Science Revision Workbook`
 
-_single underscore_
+`David Waller`
 
-**double asterisk**
+`Dec-2016`
 
-`backquote`
+`ISBN-13: 978 1292133898`
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
 
-<span style="color:blue">This might or might not be blue + _underscored text_</span> - doesn't work on preview
+### Fetch-decode-execute cycle 2 (page 4)
+
+#### Q2
+
+The same fundamental error persists throughout the question and
+answers, the assembler language instructions are reading and writing memory
+so the MAR/MDR after FDX on the implied Von Neumann architecture (ignoring
+pipelining because it's GCSE and question states "at end" of FDX) will hold
+the data address and data value not the instruction address and instruction
+data value. This mean Table 1 MAR should be 3 and MDR should be 9. Table 2
+MAR/MDR should be 4 and 3. Table 3 MAR/MDR should be 5 and 12.
+
+### RAM and ROM (page 7)
+
+#### Q4
+
+The answer says, "One from: Sets of instructions needed for the
+computer to start. Data used by a program when it is executing" but the
+question is about data stored in RAM. The "Sets of instructions needed for
+the computer to start." is a classic GCSE answer for a use of ROM, not RAM
+as pointed out in Q3 answer.
