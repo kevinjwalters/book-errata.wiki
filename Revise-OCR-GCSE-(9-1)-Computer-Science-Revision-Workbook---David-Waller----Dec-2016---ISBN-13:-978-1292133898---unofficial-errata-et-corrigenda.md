@@ -23,6 +23,8 @@ MAR/MDR should be 4 and 3. Table 3 MAR/MDR should be 5 and 12.
 
 If the question had used instructions with values (immediate addressing) with implied (from contiguous instruction addresses) storage of value within the opcode then the answer would have been correct. GCSE examples sometimes use assembler syntax like `LOAD #3` to represent these. The lack of a standard syntax makes these questions difficult to answer.
 
+##### Publisher's response
+
 > Page 4
 >
 > Table 1 should be:
@@ -67,7 +69,7 @@ as pointed out in Q3 answer.
 
 Question mentions "State one example of data which is stored in RAM" which could be intererpreted as any value stored in RAM or limited to answers which only refer to data, i.e. no instructions.
 
-Publisher's response:
+##### Publisher's response
 
 > Please change to:
 > 
