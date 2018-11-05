@@ -1,0 +1,74 @@
+## Unofficial errata et corrigenda
+
+`Revise OCR GCSE (9 1) Computer Science Revision Workbook`
+
+`David Waller`
+
+`Dec-2016`
+
+`ISBN-13: 978 1292133898`
+
+
+### Fetch-decode-execute cycle 2 (page 4)
+
+#### Q2
+
+The same fundamental error persists throughout the question and
+answers, the assembler language instructions are reading and writing memory
+so the MAR/MDR after FDX on the implied Von Neumann architecture (ignoring
+pipelining because it's GCSE and question states "at end" of FDX) will hold
+the data address and data value not the instruction address and instruction
+data value. This means Table 1 MAR should be 3 and MDR should be 9. Table 2
+MAR/MDR should be 4 and 3. Table 3 MAR/MDR should be 5 and 12.
+
+If the question had used instructions with values (immediate addressing) with implied (from contiguous instruction addresses) storage of value within the opcode then the answer would have been correct. GCSE examples sometimes use assembler syntax like `LOAD #3` to represent these. The lack of a standard syntax makes these questions difficult to answer.
+
+> Page 4
+>
+> Table 1 should be:
+>
+> Address | Contents
+> ------------ | -------------
+> Program Counter | 1
+> MAR | 3
+> MDR | 9
+> Accumulator | 9
+>
+> Answers to page 4
+>
+> Table 2 (a) should be:
+>
+> Address | Contents
+> ------------ | -------------
+> Program Counter | 2
+> MAR | 4
+> MDR | 3
+> Accumulator | 12
+> 
+> Table 3 (b) should be:
+>
+> Address | Contents
+> ------------ | -------------
+> Program Counter | 3
+> MAR | 5
+> MDR | 12
+> Accumulator | 12
+
+
+### RAM and ROM (page 7)
+
+#### Q4
+
+The answer says, "One from: Sets of instructions needed for the
+computer to start. Data used by a program when it is executing" but the
+question is about data stored in RAM. The "Sets of instructions needed for
+the computer to start." is a classic GCSE answer for a use of ROM, not RAM
+as pointed out in Q3 answer.
+
+Question mentions "State one example of data which is stored in RAM" which could be intererpreted as any value stored in RAM or limited to answers which only refer to data, i.e. no instructions.
+
+Publisher's response:
+
+> Please change to:
+> 
+> One from: Stores program instructions that the computer is processing. Stores data that the computer is using as it executes the program. 
