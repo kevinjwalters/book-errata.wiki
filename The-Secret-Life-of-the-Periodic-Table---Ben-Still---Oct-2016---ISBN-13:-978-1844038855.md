@@ -10,7 +10,7 @@
 
 This book (edition?) suffers from a lot of typesetting issues with equations and super and subscripts.
 
-In markdown there's no way (?) to align a super and subscript, the super script on this page showing the electrical charge value appears too far right and should be further to the left!
+Unfortunately, in [Github Markdown](https://guides.github.com/features/mastering-markdown/) (used to write and render this page to css/html for the browser) there's no way (?) to align a super and subscript, the super script on this page showing the electrical charge value appears too far right and should be further to the left!
 
 In page order.
 
