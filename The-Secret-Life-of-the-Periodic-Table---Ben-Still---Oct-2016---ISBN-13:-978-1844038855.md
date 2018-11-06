@@ -112,3 +112,10 @@ Iodine ion rendered as I-, should be I<sup>-</sup>.
 Triiodide ion rendered as I3-, should be I<sub>3</sub><sup>-</sup>.
 
 [Iodine-131](https://en.wikipedia.org/wiki/Iodine-131) rendered as 131I, should be <sup>131</sup>I.
+
+### Argon (page 135)
+
+Potassium-40 rendered as 40K, should be <sup>40</sup>K.
+
+Argon-40 rendered as 40Ar, should be <sup>40</sup>Ar.
+
