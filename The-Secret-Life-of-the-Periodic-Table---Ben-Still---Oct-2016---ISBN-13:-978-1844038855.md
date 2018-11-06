@@ -182,3 +182,7 @@ Alfie's surname is Maddock not Maddox.
 ### Hall of Fame (page 180)
 
 [Cyclopentadienyl ion](https://en.wikipedia.org/wiki/Sodium_cyclopentadienide) shown as C<sub>5</sub>H<sub>4</sub><sup>-</sup> and Cp, should be C<sub>5</sub>H<sub>5</sub><sup>-</sup> and Cp<sup>-</sup>.
+
+### Future Elements (page 186)
+
+Discussion on element 122 renders it as 3<sup>06</sup>Ubb, should be <sup>306</sup>Ubb.
