@@ -51,8 +51,15 @@ Diethyl Zinc rendered as (C<sub>2</sub>H<sub>5</sub>)<sup>2</sup>Zn, should be (
 
 [Molybdate](https://en.wikipedia.org/wiki/Molybdate) ions rendered as MoO<sub>42</sub>-, should be MoO<sub>4</sub><sup>2-</sup>.
 
-### Technetium (page 76)
+### Technetium (page 76-77)
 
 Abundance is 3x10-9 mg/kg - it means 3x10<sup>-9</sup> mg/kg.
 
+Refers to specific isotope as technetium-90m, inconsistent notation, potassium-40 (no m) is used on page 43.
+
+<!-- E174 no subscript used on page 81, somewhere else a subscript is used -->
+
+### Rhenium (page 86)
+
+Abundance is 7x10-4 mg/kg - it means 7x10<sup>-4</sup> mg/kg.
 
