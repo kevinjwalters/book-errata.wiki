@@ -67,3 +67,6 @@ Abundance is 7x10-4 mg/kg - it means 7x10<sup>-4</sup> mg/kg.
 
 [ITO](https://en.wikipedia.org/wiki/Indium_tin_oxide) looks wrong (Sn is symbol for tin) but it's correct as it's being used as an abbreviation.
 
+### Arsenic (page 107)
+
+Arsenic trioxide rendered as As<sub>2O3</sub>, should be As<sub>2</sub>O<sub>3</sub>.
