@@ -173,6 +173,8 @@ Isotopes are listed as 227Ac and 225Ac, should be <sup>227</sup>Ac and <sup>225<
 
 Abundance is 3x10-12 mg/kg - it means 3x10<sup>-12</sup> mg/kg.
 
-### Plutonium (page 169)
+### Plutonium (page 169-170)
 
 Abundance is 3x10-11 mg/kg - it means 3x10<sup>-11</sup> mg/kg.
+
+Alfie's surname is Maddock not Maddox.
