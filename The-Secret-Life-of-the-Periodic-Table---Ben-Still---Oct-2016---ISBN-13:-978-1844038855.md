@@ -103,4 +103,12 @@ Fluoride ion rendered as F-, should be F<sup>-</sup>.
 
 Hydrogen ion rendered as H+, should be H<sup>+</sup>.
 
-Free radicals in CCl<sub>3</sub>F -> CCl<sub>2</sub>F. + Cl. are rendered as full-stop suffixed on baseline, dots should either me in middle (&sdot;) or superscripts, see [Wikipedia: Radical ion](https://en.wikipedia.org/wiki/Radical_ion)s. Oxygen free-radical (see [Wikipedia: Reactive oxygen species](https://en.wikipedia.org/wiki/Reactive_oxygen_species)) is rendered as O<sub>2</sub>-, should be <sup>&sdot;</sup>O<sub>2</sub><sup>-</sup>
+Free radicals in CCl<sub>3</sub>F -> CCl<sub>2</sub>F. + Cl. are rendered as full-stop suffixed on baseline, dots should either me in middle (&sdot;) or superscripts, see [Wikipedia: Radical ion](https://en.wikipedia.org/wiki/Radical_ion)s. Oxygen free-radical (see [Wikipedia: Reactive oxygen species](https://en.wikipedia.org/wiki/Reactive_oxygen_species)) is rendered as O<sub>2</sub>-, should be <sup>&sdot;</sup>O<sub>2</sub><sup>-</sup>.
+
+### Iodine (page 130-131)
+
+Iodine ion rendered as I-, should be I<sup>-</sup>.
+
+Triiodide ion rendered as I3-, should be I<sub>3</sub><sup>-</sup>.
+
+[Iodine-131](https://en.wikipedia.org/wiki/Iodine-131) rendered as 131I, should be <sup>131</sup>I.
