@@ -121,7 +121,9 @@ Triiodide ion rendered as I3-, should be I<sub>3</sub><sup>-</sup>.
 
 Abundance is 3x10-20 mg/kg - it means 3x10<sup>-20</sup> mg/kg.
 
-### Argon (page 135)
+### Argon (page 134-135)
+
+The Discovery section starts with "Shortly after discovery of argon," which makes no sense as this is about Argon. Amazon user [Stephen](https://www.amazon.co.uk/gp/customer-reviews/R26EVR86UGSGIF) spotted this.
 
 Potassium-40 rendered as 40K, should be <sup>40</sup>K.
 
