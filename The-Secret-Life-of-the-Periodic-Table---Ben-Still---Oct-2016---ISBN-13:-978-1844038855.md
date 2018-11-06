@@ -16,3 +16,10 @@ In markdown there's no way (?) to align a super and subscript, the super script 
 
 Abundance is 1x10-18 mg/kg - it means 1x10<sup>-18</sup> mg/kg.
 
+### Scandium (page 58)
+
+[Scandium Oxide](https://en.wikipedia.org/wiki/Scandium_oxide): Sc<sub>2O3</sub> should be Sc<sub>2</sub>O<sub>3</sub>.
+
+### Titanium (page 59)
+
+Most references to titanium dioxide (TiO<sub>2</sub>) are correct bar one which is rendered as TiO2.
