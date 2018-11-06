@@ -74,3 +74,7 @@ Arsenic trioxide rendered as As<sub>2O3</sub>, should be As<sub>2</sub>O<sub>3</
 ### Antimony (page 108)
 
 Antimony(III) trioxide rendered as Sb2O<sub>3</sub>, should be Sb<sub>2</sub>O<sub>3</sub>.
+
+### Tellurium (page 109)
+
+Dimethyl telluride rendered as (CH<sub>3</sub>)<sup>2</sup>Te, should be (CH<sub>3</sub>)<sub>2</sub>Te.
