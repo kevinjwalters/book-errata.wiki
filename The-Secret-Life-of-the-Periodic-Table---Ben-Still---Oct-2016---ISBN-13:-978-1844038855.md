@@ -83,3 +83,10 @@ Dimethyl telluride rendered as (CH<sub>3</sub>)<sup>2</sup>Te, should be (CH<sub
 
 Abundance is 2x10-10 mg/kg - it means 2x10<sup>-10</sup> mg/kg.
 
+### Phosphorus (page 117)
+
+Phosphate rendered as PO<sub>43</sub>-, should be PO<sub>4</sub><sup>3-</sup>.
+
+### Sulfur (page 119)
+
+Hydrogen sulphide rendered as H2S, should be H<sub>2</sub>S.
