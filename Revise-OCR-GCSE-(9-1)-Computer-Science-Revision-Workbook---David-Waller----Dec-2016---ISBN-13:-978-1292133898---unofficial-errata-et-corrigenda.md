@@ -14,7 +14,7 @@ Contact: enquiries@pearson.com.
 
 #### Q2
 
-**kjw**: The same fundamental error persists throughout the question and
+`kjw`: The same fundamental error persists throughout the question and
 answers, the assembler language instructions are reading and writing memory
 so the MAR/MDR after FDX on the implied [Von Neumann architecture](https://en.wikipedia.org/wiki/Von_Neumann_architecture) (ignoring
 [pipelining](https://en.wikipedia.org/wiki/Pipeline_(computing)) because it's GCSE and question states "at end" of [FDX](https://en.wikipedia.org/wiki/Instruction_cycle)) will hold
@@ -62,7 +62,7 @@ If the question had used instructions with values (immediate addressing) with im
 
 #### Q4
 
-**kjw**: The answer says, "One from: Sets of instructions needed for the
+`kjw`: The answer says, "One from: Sets of instructions needed for the
 computer to start. Data used by a program when it is executing" but the
 question is about data stored in RAM. The "Sets of instructions needed for
 the computer to start." is a classic GCSE answer for a use of ROM, not RAM
@@ -79,6 +79,8 @@ Question mentions "State one example of data which is stored in RAM" which could
 
 ### Ethical and legal issues (page 31)
 
-**Owen**: The answer for 1(b) includes "It has been estimated that about 50% of jobs in the film industry have been lost by the copying and sharing of videos. Peer-to-peer sharing therefore creates unemployment." This could be a misinterpretation of [BBC dot.life blog: How damaging is illegal file-sharing?](http://www.bbc.co.uk/blogs/technology/2009/05/how_damaging_is_illegal_filesh.html) which references "a report produced by consultants called Europe Economics, which was commissioned by one of the creative bodies". The key issue here is the BBC article says threatened, _not lost_:
+`Owen`: The answer for 1(b) includes "It has been estimated that about 50% of jobs in the film industry have been lost by the copying and sharing of videos. Peer-to-peer sharing therefore creates unemployment." This could be a misinterpretation of [BBC dot.life blog: How damaging is illegal file-sharing?](http://www.bbc.co.uk/blogs/technology/2009/05/how_damaging_is_illegal_filesh.html) which references "a report produced by consultants called Europe Economics, which was commissioned by one of the creative bodies". The key issue here is the BBC article says threatened, _not lost_:
 
 > It says up to 800,000 jobs in the creative industries, out of 1.8 million in total, are threatened.
+
+_TODO - REPORT._
