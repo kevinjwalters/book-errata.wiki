@@ -162,3 +162,9 @@ Terbium ion rendered as Tb<sup>+3</sup>, should be Tb<sup>3+</sup>.
 ### Atom Bomb (page 159)
 
 Superscript problems, E=mc2 should be E=mc<sup>2</sup> and units for c<sup>2</sup> should me m<sup>2</sup>/s<sup>2</sup>.
+
+### Actinium (page 162)
+
+Abundance is 5.5x10-10 mg/kg - it means 5.5x10<sup>-10</sup> mg/kg.
+
+Isotopes are listed as 227Ac and 225Ac, should be <sup>227</sup>Ac and <sup>225</sup>Ac.
