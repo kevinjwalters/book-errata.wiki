@@ -90,3 +90,7 @@ Phosphate rendered as PO<sub>43</sub>-, should be PO<sub>4</sub><sup>3-</sup>.
 ### Sulfur (page 119)
 
 Hydrogen sulphide rendered as H2S, should be H<sub>2</sub>S.
+
+### Nitrogen (page 121)
+
+Nitrogen molecule rendered as N2, should be N<sub>2</sub>.
