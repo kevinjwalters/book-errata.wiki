@@ -70,3 +70,7 @@ Abundance is 7x10-4 mg/kg - it means 7x10<sup>-4</sup> mg/kg.
 ### Arsenic (page 107)
 
 Arsenic trioxide rendered as As<sub>2O3</sub>, should be As<sub>2</sub>O<sub>3</sub>.
+
+### Antimony (page 108)
+
+Antimony(III) trioxide rendered as Sb2O<sub>3</sub>, should be Sb<sub>2</sub>O<sub>3</sub>.
