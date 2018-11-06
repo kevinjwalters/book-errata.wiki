@@ -37,3 +37,12 @@ Superoxide O<sub>2</sub><sup>-</sup> is mis-rendered as O<sub>2</sub>-.
 ### Copper (page 69)
 
 Copper ions are misrendered as Cu+ and Cu<sub>2</sub>+, should be Cu<sup>+</sup> and Cu<sup>2+</sup>.
+
+### Zinc (page 71)
+
+Ethyl Iodide renders as C<sub>2</sub>H<sub>5I</sub>, should be C<sub>2</sub>H<sub>5</sub>I.
+
+Ethyl free raditcal renders as C<sub>2</sub>H<sub>5</sub>+, should be C<sub>2</sub>H<sub>5</sub><sup>+</sup>.
+
+Diethyl Zinc rendered as (C<sub>2</sub>H<sub>5</sub>)<sup>2</sup>Zn, should be (C<sub>2</sub>H<sub>5</sub>)
+<sub>2</sub>Zn.
