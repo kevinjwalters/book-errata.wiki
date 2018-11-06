@@ -84,3 +84,12 @@ Question mentions "State one example of data which is stored in RAM" which could
 > It says up to 800,000 jobs in the creative industries, out of 1.8 million in total, are threatened.
 
 _TODO - REPORT._
+
+### Transmission Media (page 15)
+
+`kjw`: Answer comparing fibre to copper states, "Advantage: Signals are transmitted over longer distances and at faster speeds." This is true if faster speeds refers to bandwidth and not latency/propagation speed.
+
+Signal propagation is a bit complicated for GCSE but even single-mode fibre appears to be _very slightly_ slower:
+* https://networkengineering.stackexchange.com/questions/16438/speed-of-light-in-copper-vs-fiber-why-is-fiber-better
+* https://physics.stackexchange.com/questions/80043/how-fast-does-light-travel-through-a-fibre-optic-cable
+The question isn't about this but the lowest latency link would be microwave or similar with direct line of sight through air.
