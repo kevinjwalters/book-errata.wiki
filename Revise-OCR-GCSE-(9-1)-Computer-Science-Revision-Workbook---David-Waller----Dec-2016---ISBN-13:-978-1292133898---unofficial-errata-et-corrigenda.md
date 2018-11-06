@@ -75,3 +75,10 @@ Question mentions "State one example of data which is stored in RAM" which could
 > Please change to:
 > 
 > One from: Stores program instructions that the computer is processing. Stores data that the computer is using as it executes the program. 
+
+
+### Ethical and legal issues (page 31)
+
+**Owen**: The answer for 1(b) includes "It has been estimated that about 50% of jobs in the film industry have been lost by the copying and sharing of videos. Peer-to-peer sharing therefore creates unemployment." This could be a misinterpretation of [BBC dot.life blog: How damaging is illegal file-sharing?](http://www.bbc.co.uk/blogs/technology/2009/05/how_damaging_is_illegal_filesh.html) which references "a report produced by consultants called Europe Economics, which was commissioned by one of the creative bodies". The key issue here is the BBC article says threatened, _not lost_:
+
+> It says up to 800,000 jobs in the creative industries, out of 1.8 million in total, are threatened.
