@@ -40,7 +40,7 @@ Copper ions are misrendered as Cu+ and Cu<sub>2</sub>+, should be Cu<sup>+</sup>
 
 ### Zinc (page 71)
 
-Ethyl Iodide renders as C<sub>2</sub>H<sub>5I</sub>, should be C<sub>2</sub>H<sub>5</sub>I.
+Ethyl Iodide rendered as C<sub>2</sub>H<sub>5I</sub>, should be C<sub>2</sub>H<sub>5</sub>I.
 
 Ethyl free raditcal rendered as C<sub>2</sub>H<sub>5</sub>+, should be C<sub>2</sub>H<sub>5</sub><sup>+</sup>.
 
@@ -50,4 +50,9 @@ Diethyl Zinc rendered as (C<sub>2</sub>H<sub>5</sub>)<sup>2</sup>Zn, should be (
 ### Molybdenum (page 75)
 
 [Molybdate](https://en.wikipedia.org/wiki/Molybdate) ions rendered as MoO<sub>42</sub>-, should be MoO<sub>4</sub><sup>2-</sup>.
+
+### Technetium (page 76)
+
+Abundance is 3x10-9 mg/kg - it means 3x10<sup>-9</sup> mg/kg.
+
 
