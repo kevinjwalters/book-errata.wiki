@@ -128,3 +128,9 @@ Argon-40 rendered as 40Ar, should be <sup>40</sup>Ar.
 Abundance is 1x10-4 mg/kg - it means 1x10<sup>-4</sup> mg/kg.
 
 Krypton-85 rendered as 85Kr, should be <sup>85</sup>Kr.
+
+### Xenon (page 138-139)
+
+Abundance is 3x10-5 mg/kg - it means 3x10<sup>-5</sup> mg/kg.
+
+Platinum Hexafluoride rendered as PtF6 multiple times, should be PtF<sub>6</sub>.
