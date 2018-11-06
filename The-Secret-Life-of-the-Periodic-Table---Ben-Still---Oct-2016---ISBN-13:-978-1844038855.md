@@ -8,7 +8,7 @@
 
 `ISBN-13: 978-1844038855`
 
-This book (edition?) suffers from a lot of typesetting issues with equations and super and subscripts.
+This book (edition?) suffers from a lot of typesetting issues with equations and super and subscripts. This isn't a problem for someone familiar with the notation but it's problematic for young children. It does present a useful exercise with increased reader vigilance for spotting and correcting this classs of error in the book.
 
 Unfortunately, in [Github Markdown](https://guides.github.com/features/mastering-markdown/) (used to write and render this page to css/html for the browser) there's no way (?) to align a super and subscript, the super script on this page showing the electrical charge value appears too far right and should be further to the left!
 
@@ -42,7 +42,12 @@ Copper ions are misrendered as Cu+ and Cu<sub>2</sub>+, should be Cu<sup>+</sup>
 
 Ethyl Iodide renders as C<sub>2</sub>H<sub>5I</sub>, should be C<sub>2</sub>H<sub>5</sub>I.
 
-Ethyl free raditcal renders as C<sub>2</sub>H<sub>5</sub>+, should be C<sub>2</sub>H<sub>5</sub><sup>+</sup>.
+Ethyl free raditcal rendered as C<sub>2</sub>H<sub>5</sub>+, should be C<sub>2</sub>H<sub>5</sub><sup>+</sup>.
 
 Diethyl Zinc rendered as (C<sub>2</sub>H<sub>5</sub>)<sup>2</sup>Zn, should be (C<sub>2</sub>H<sub>5</sub>)
 <sub>2</sub>Zn.
+
+### Molybdenum (page 75)
+
+[Molybdate](https://en.wikipedia.org/wiki/Molybdate) ions rendered as MoO<sub>42</sub>-, should be MoO<sub>4</sub><sup>2-</sup>.
+
