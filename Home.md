@@ -1,4 +1,4 @@
 A collection of book errata, corrigenda and comments.
 
- * [Revise OCR GCSE (9-1) Computer Science Revision Workbook - David Waller - Dec 2016 - ISBN-13: 978-1292133898](./Revise-OCR-GCSE-(9-1)-Computer-Science-Revision-Workbook---David-Waller---Dec-2016---ISBN-13:-978-1292133898---unofficial-errata-et-corrigenda)
+ * [[Revise OCR GCSE (9-1) Computer Science Revision Workbook - David Waller - Dec 2016 - ISBN-13: 978-1292133898|Revise-OCR-GCSE-(9-1)-Computer-Science-Revision-Workbook---David-Waller---Dec-2016---ISBN-13:-978-1292133898---unofficial-errata-et-corrigenda]]
  * [[The Secret Life of the Periodic Table - Ben Still - Oct 2016 - ISBN-13: 978-1844038855|TheSecretLifeOfThe PeriodicTable---978-1844038855]]
