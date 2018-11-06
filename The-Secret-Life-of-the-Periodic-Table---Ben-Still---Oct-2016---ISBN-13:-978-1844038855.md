@@ -63,3 +63,7 @@ Refers to specific isotope as technetium-90m, inconsistent notation, potassium-4
 
 Abundance is 7x10-4 mg/kg - it means 7x10<sup>-4</sup> mg/kg.
 
+### Indium (page 97)
+
+[ITO](https://en.wikipedia.org/wiki/Indium_tin_oxide) looks wrong (Sn is symbol for tin) but it's correct as it's being used as an abbreviation.
+
