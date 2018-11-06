@@ -158,3 +158,7 @@ That is probably referring to the patient injected with [a gadolonium-based cont
 ### Terbium (page 151)
 
 Terbium ion rendered as Tb<sup>+3</sup>, should be Tb<sup>3+</sup>.
+
+### Atom Bomb (page 159)
+
+Superscript problems, E=mc2 should be E=mc<sup>2</sup> and units for c<sup>2</sup> should me m<sup>2</sup>/s<sup>2</sup>.
