@@ -94,3 +94,11 @@ Hydrogen sulphide rendered as H2S, should be H<sub>2</sub>S.
 ### Nitrogen (page 121)
 
 Nitrogen molecule rendered as N2, should be N<sub>2</sub>.
+
+### Fluorine (page 127)
+
+Fluoride ion rendered as F-, should be F<sup>-</sup>.
+
+[Calcium hydroxylapatite](https://en.wikipedia.org/wiki/Hydroxyapatite) rendered as Ca<sub>5</sub>(PO<sub>4</sub>)<sup>3</sup>OH, should be Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>OH.
+
+Hydrogen ion rendered as H+, should be H<sup>+</sup>.
