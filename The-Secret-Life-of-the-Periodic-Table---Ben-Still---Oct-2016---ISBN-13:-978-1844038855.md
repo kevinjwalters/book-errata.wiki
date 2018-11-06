@@ -67,6 +67,14 @@ Refers to specific isotope as technetium-90m, inconsistent notation, potassium-4
 
 Abundance is 7x10-4 mg/kg - it means 7x10<sup>-4</sup> mg/kg.
 
+### Mercury (page 92)
+
+Caption on [Compact fluorescent lamp](https://en.wikipedia.org/wiki/Compact_fluorescent_lamp) reads:
+
+> Mercury vapour is excited by electricity inside energy-saving compact fluorescent light bulbs as it provides a natural spectrum of light.
+
+Natural here is referring to the continuous spectra of sunlight but a (low pressure) mercury vapour/discharge lamp produces a few narrowbands with most energy in the ultra-violet range. [Phospors](https://en.wikipedia.org/wiki/Phosphor) are required to convert these into "natural" light - these are the white coating on the inside of the lamp.
+
 ### Indium (page 97)
 
 [ITO](https://en.wikipedia.org/wiki/Indium_tin_oxide) looks wrong (Sn is symbol for tin) but it's correct as it's being used as an abbreviation.
