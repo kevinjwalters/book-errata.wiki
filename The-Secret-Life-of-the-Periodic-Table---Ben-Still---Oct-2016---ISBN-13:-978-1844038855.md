@@ -29,3 +29,7 @@ Most references to titanium dioxide (TiO<sub>2</sub>) are correct bar one which 
 ### Manganese (page 63)
 
 Superoxide O<sub>2</sub><sup>-</sup> is mis-rendered as O<sub>2</sub>-.
+
+### Iron (page 64)
+
+[Iron-56](https://en.wikipedia.org/wiki/Iron-56) on the graph label should be <sup>56</sup>Fe, not Fe<sup>56</sup>.
