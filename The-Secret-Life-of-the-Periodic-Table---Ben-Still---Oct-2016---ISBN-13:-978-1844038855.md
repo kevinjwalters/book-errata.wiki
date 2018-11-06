@@ -143,3 +143,6 @@ Platinum Hexafluoride rendered as PtF6 multiple times, should be PtF<sub>6</sub>
 
 Cerium(III) oxide rendered as Ce<sub>2O3</sub>, should be Ce<sub>2</sub>O<sub>3</sub>.
 
+### Promethium (page 147}
+
+Abundance is 2x10-19 mg/kg - it means 2x10<sup>-19</sup> mg/kg.
