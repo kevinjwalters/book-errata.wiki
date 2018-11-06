@@ -178,3 +178,7 @@ Abundance is 3x10-12 mg/kg - it means 3x10<sup>-12</sup> mg/kg.
 Abundance is 3x10-11 mg/kg - it means 3x10<sup>-11</sup> mg/kg.
 
 Alfie's surname is Maddock not Maddox.
+
+### Hall of Fame (page 180)
+
+[Cyclopentadienyl ion](https://en.wikipedia.org/wiki/Sodium_cyclopentadienide) shown as C<sub>5</sub>H<sub>4</sub><sup>-</sup> and Cp, should be C<sub>5</sub>H<sub>5</sub><sup>-</sup> and Cp<sup>-</sup>.
