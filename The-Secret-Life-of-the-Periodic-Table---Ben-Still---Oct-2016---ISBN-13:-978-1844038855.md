@@ -33,3 +33,7 @@ Superoxide O<sub>2</sub><sup>-</sup> is mis-rendered as O<sub>2</sub>-.
 ### Iron (page 64)
 
 [Iron-56](https://en.wikipedia.org/wiki/Iron-56) on the graph label should be <sup>56</sup>Fe, not Fe<sup>56</sup>.
+
+### Copper (page 69)
+
+Copper ions are misrendered as Cu+ and Cu<sub>2</sub>+, should be Cu<sup>+</sup> and Cu<sup>2+</sup>.
