@@ -138,3 +138,8 @@ Krypton-85 rendered as 85Kr, should be <sup>85</sup>Kr.
 Abundance is 3x10-5 mg/kg - it means 3x10<sup>-5</sup> mg/kg.
 
 Platinum Hexafluoride rendered as PtF6 multiple times, should be PtF<sub>6</sub>.
+
+### Cerium (page 144)
+
+Cerium(III) oxide rendered as Ce<sub>2O3</sub>, should be Ce<sub>2</sub>O<sub>3</sub>.
+
