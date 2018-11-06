@@ -168,3 +168,11 @@ Superscript problems, E=mc2 should be E=mc<sup>2</sup> and units for c<sup>2</su
 Abundance is 5.5x10-10 mg/kg - it means 5.5x10<sup>-10</sup> mg/kg.
 
 Isotopes are listed as 227Ac and 225Ac, should be <sup>227</sup>Ac and <sup>225</sup>Ac.
+
+### Neptunium (page 168)
+
+Abundance is 3x10-12 mg/kg - it means 3x10<sup>-12</sup> mg/kg.
+
+### Plutonium (page 169)
+
+Abundance is 3x10-11 mg/kg - it means 3x10<sup>-11</sup> mg/kg.
