@@ -8,9 +8,13 @@
 
 `ISBN-13: 978-1844038855`
 
-This book (edition?) suffers from a lot of typesetting issues with equations and super and subscripts. This isn't a problem for someone familiar with the notation but it's problematic for young children. It does present a useful exercise with increased reader vigilance for spotting and correcting this classs of error in the book.
+This book (edition?) suffers from a lot of typesetting issues with equations and super and subscripts. This isn't a problem for someone familiar with the notation but it's problematic for young children. It does present a useful exercise with increased reader vigilance for spotting and correcting this classs of error in the book. The general syntax is (slide borrowed from Amy Martin's [Glow in the Dark](http://slideplayer.com/slide/6278542/) presentation):
 
-Unfortunately, in [Github Markdown](https://guides.github.com/features/mastering-markdown/) (used to write and render this page to css/html for the browser) there's no way (?) to align a super and subscript, the super script on this page showing the electrical charge value appears too far right and should be further to the left!
+![Element symbols](https://github.com/kevinjwalters/book-errata/blob/master/images/borrowed/amy-martin/glow-in-the-dark/Element-symbols.small.jpg)
+
+_Unfortunately_, in [Github Markdown](https://guides.github.com/features/mastering-markdown/) (used to write and render this page to css/html for the browser) there's no way (?) to align a super and subscript, the super script on this page showing the electrical charge value appears too far right and should be further to the left! 
+
+[Element symbol - higher resolution.](https://github.com/kevinjwalters/book-errata/blob/master/images/borrowed/amy-martin/glow-in-the-dark/Element-symbols.small.jpg)
 
 In page order.
 
