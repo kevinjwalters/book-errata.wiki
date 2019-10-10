@@ -16,6 +16,10 @@ Reminder for tags to use:
 * `DEBATE` - debateable issue
 * `EXTRA` - information beyond GCE A level
 
-### Processor Components - Components of a Computer - Exercise (page 6)
+### Components of a Computer - Processor Components - Exercise (page 6)
 
 `DEBATE` `kjw`: Question 2.i says `Memory unit` - this has _not_ been defined, emphasis on use of `unit`. Control unit has been defined.
+
+### Components of a Computer - Processor Performance - Words and word size - Address bus (page 8)
+
+`DEBATE` `kjw`: This may just be a simplification but the addresses can be at word / bus width resolution, e.g. a 32bit wide data and address bus could address 16GiB if memory operations were limited to word-aligned writes/reads.
