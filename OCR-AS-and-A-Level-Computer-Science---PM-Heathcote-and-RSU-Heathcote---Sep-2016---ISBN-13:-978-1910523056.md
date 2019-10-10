@@ -49,7 +49,7 @@ Reminder for tags to use:
 
 `TTYPO` `kjw`: comma missing from `STO` instruction.
 
-`LERROR` `kjw`: `However, because each instructions [sic] takes the same amount of time, i.e. one clock cycle` - most people would interpret `takes` as the duration of execution from start to finish, not just the ability to issue the instruction. A load from memory is highly unlikely to guarantee to complete within a single clock cycle. Also, plural typo `instructions`.
+`LERROR` `kjw`: `However, because each instructions [sic] takes the same amount of time, i.e. one clock cycle` - most people would interpret `takes` as the duration of execution from start to finish, not just the ability to issue the instruction. A load from memory (`LDA` in the cited code) is highly unlikely to guarantee to complete within a single clock cycle. Also, plural typo `instructions`.
 
 `DEBATE` `kjw`: `RISC has largely replaced CISC as a processor design` - I would agree with this but an astute reader would query the current Intel x86 chips (P6) which have the appearance of CISC but with a more complex story under the covers.
 
