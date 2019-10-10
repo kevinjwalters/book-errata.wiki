@@ -53,6 +53,12 @@ Reminder for tags to use:
 
 `DEBATE` `kjw`: `RISC has largely replaced CISC as a processor design` - I would agree with this but an astute reader would query the current Intel x86 chips (P6) which have the appearance of CISC but with a more complex story under the covers.
 
+#### Co-processor systems (page 13)
+
+`DEBATE` `kjw`: `It may be used to perform floating point arithmetic` - given use of present tense this looks like an error. The days of the 80387 and the 68881 are long gone, the more current ARM Cortex-M0 design doesn't have an FP co-pro.
+
 #### Multi-core and parallel systems (page 13)
 
 `DEBATE` `kjw`: Would be intersting to know the (authoritative) source for IBM Blue Gene having `4,098` processors. Blue Gene racks appears to have 1024 processors and used a 3D interconnect which does not require all dimensions to be the same. 4096 is a power is 2^12. The other two could be spares or for interfacing or scheduling or a typo??
+
+
