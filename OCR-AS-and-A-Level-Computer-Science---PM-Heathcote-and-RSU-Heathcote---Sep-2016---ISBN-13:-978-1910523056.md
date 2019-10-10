@@ -29,3 +29,10 @@ Reminder for tags to use:
 #### Exercises (page 9)
 
 `EXTRA` `kjw`: Q2 the previous text combined with the code suggests this is an unusual machine with fixed size  instructions, a 16bit data bus, 8bit registers and an 8bit address bus. The Penium is mentioned on the previous page and while its murky 8086 ancestry with _segment_ feature may not be covered by A level it is still capable of alternate techniques for addressing more memory.
+
+### Components of a Computer - Input Devices
+
+#### Digital Cameras (page 18)
+
+`LERROR` `kjw`: The `Bayer colour filter` figure shows a filter which is reflecting certain wavelengths of (perpendicular) light at strange angles. This is far from a simple abosrption filter. It suggests it's either dichroic or diffractive, the latter is more likely based on the angles. I'd like to know whose design of sensor this is as it looks like an incorrect diagram. The approaches using diffraction appear to be more about dispersing the incident multi-spectrial light to different sensors rather than any sort of reflecting to a light dump - see https://www.cinema5d.com/the-future-of-image-sensor-technology-beyond-the-bayer-cfa/ 
+
