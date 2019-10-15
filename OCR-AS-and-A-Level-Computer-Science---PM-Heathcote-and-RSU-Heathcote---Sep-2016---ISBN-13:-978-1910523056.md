@@ -79,3 +79,10 @@ Reminder for tags to use:
 #### What is an operating System? (page 30)
 
 `DEBATE` `kjw`: uses the term `loader` - `boot loader` would be more specific and avoid confusion with [loader](https://en.wikipedia.org/wiki/Loader_(computing)) that loads executables and libraries into memory.
+
+
+### Systems Software - Programming Language Translations
+
+#### Linkers and loaders (page 49)
+
+`LERROR` `kjw`: `Is is the job of the linker to put the appropriate machine addresses in all the external call and return instructions` - `call` makes sense, `return` does not as this as an instruction would not use an address even for the non-classical link register approach.
