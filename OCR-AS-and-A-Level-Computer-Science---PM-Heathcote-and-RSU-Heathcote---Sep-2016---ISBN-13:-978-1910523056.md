@@ -31,6 +31,26 @@ Reminder for tags to use:
 
 `EXTRA` `kjw`: Q2 the previous text combined with the code suggests this is an unusual machine with fixed size  instructions, a 16bit data bus, 8bit registers and an 8bit address bus. The Pentium is mentioned on the previous page and while its murky 8086 ancestry with _segment_ feature may not be covered by A level it is still capable of alternate techniques for addressing more memory.
 
+
+### Components of a Computer - Types of Processor
+
+#### Reduced Instruction Set Computers (RISC) (page 12)
+
+`TTYPO` `kjw`: comma missing from `STO` instruction.
+
+`LERROR` `kjw`: `However, because each instructions [sic] takes the same amount of time, i.e. one clock cycle` - most people would interpret `takes` as the duration of execution from start to finish, not just the ability to issue the instruction. A load from memory (`LDA` in the cited code) is highly unlikely to guarantee to complete within a single clock cycle. Also, plural typo `instructions`.
+
+`DEBATE` `kjw`: `RISC has largely replaced CISC as a processor design` - I would agree with this but an astute reader would query the current Intel x86 chips (P6) which have the appearance of CISC but with a more complicated story under the covers.
+
+#### Co-processor systems (page 13)
+
+`DEBATE` `kjw`: `It may be used to perform floating point arithmetic` - given use of present tense this looks like an error. The days of the 80387 and the 68881 are long gone, the more current ARM Cortex-M0 design doesn't have an FP co-pro.
+
+#### Multi-core and parallel systems (page 13)
+
+`DEBATE` `kjw`: Would be intersting to know the (authoritative) source for IBM Blue Gene having `4,098` processors. Blue Gene racks appears to have 1024 processors and used a 3D interconnect which does not require all dimensions to be the same. 4096 is a power is 2^12. The other two could be spares or for interfacing or scheduling or a typo??
+
+
 ### Components of a Computer - Input Devices
 
 #### Digital Cameras (page 18)
@@ -43,22 +63,6 @@ Reminder for tags to use:
 
 `LERROR` `kjw`: It says `Liquid Crystal display (LCD) monitors contains groups of red, green, blue diodes to form each pixel`. This looks wrong probably due to confusion/typo with diodes from the D in LED. TODO NOTE THIS ACTUALLY NEEDS ALTERNATION! COULD BE TFT CONFUSION.
 
-### Components of a Computer - Types of Processor
 
-#### Reduced Instruction Set Computers (RISC)
-
-`TTYPO` `kjw`: comma missing from `STO` instruction.
-
-`LERROR` `kjw`: `However, because each instructions [sic] takes the same amount of time, i.e. one clock cycle` - most people would interpret `takes` as the duration of execution from start to finish, not just the ability to issue the instruction. A load from memory (`LDA` in the cited code) is highly unlikely to guarantee to complete within a single clock cycle. Also, plural typo `instructions`.
-
-`DEBATE` `kjw`: `RISC has largely replaced CISC as a processor design` - I would agree with this but an astute reader would query the current Intel x86 chips (P6) which have the appearance of CISC but with a more complex story under the covers.
-
-#### Co-processor systems (page 13)
-
-`DEBATE` `kjw`: `It may be used to perform floating point arithmetic` - given use of present tense this looks like an error. The days of the 80387 and the 68881 are long gone, the more current ARM Cortex-M0 design doesn't have an FP co-pro.
-
-#### Multi-core and parallel systems (page 13)
-
-`DEBATE` `kjw`: Would be intersting to know the (authoritative) source for IBM Blue Gene having `4,098` processors. Blue Gene racks appears to have 1024 processors and used a 3D interconnect which does not require all dimensions to be the same. 4096 is a power is 2^12. The other two could be spares or for interfacing or scheduling or a typo??
 
 
