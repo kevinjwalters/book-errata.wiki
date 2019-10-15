@@ -62,4 +62,12 @@ Reminder for tags to use:
 
 #### Screens - LCD monitors (page 20)
 
-`LERROR` `kjw`: It says `Liquid Crystal display (LCD) monitors contains groups of red, green, blue diodes to form each pixel`. This looks wrong probably due to confusion/typo with diodes from the **D** in LE**D** or maybe the transistors which are part of the TFT? They cannot be diodes because a _requirement_ for LCD is to alternate the voltage across the electrodes. Also, the advantage list would also be better if the fourth item said "LEDs for back-lighting" rather than just "LEDs" to avoid any confusion. 
+`LERROR` `kjw`: It says `Liquid Crystal display (LCD) monitors contains groups of red, green, blue diodes to form each pixel`. This looks wrong probably due to confusion/typo with diodes from the **D** in LE**D** or maybe the transistors which are part of the TFT? They cannot be diodes because a _requirement_ for LCD is to alternate the voltage across the electrodes. Also, the advantage list would also be better if the fourth item said `LEDs for back-lighting` rather than just `LEDs` to avoid any confusion. 
+
+
+### Printers
+
+#### Laser Printers (page 21)
+
+`DEBATE` `kjw`: `which are 1200 dpi makes photorealistic prints impossible and best left to inkjet printers` strongly suggest dpi is responsible for lack problematic reproduction of photographs. Given that 300dpi dye sublimation printers did a good job, this is more likely to be due to the lack of mixing/diffusion of the CMYK toner dots on a laser and hence its failure to produce the required continuous colour range needed for photographs.
+
