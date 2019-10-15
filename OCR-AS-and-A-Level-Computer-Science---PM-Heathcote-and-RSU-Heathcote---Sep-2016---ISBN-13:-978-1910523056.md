@@ -57,12 +57,9 @@ Reminder for tags to use:
 
 `LERROR` `kjw`: The `Bayer colour filter` figure shows a filter which is reflecting certain wavelengths of (perpendicular) light at strange angles. This is far from a simple abosrption filter. It suggests it's either dichroic or diffractive, the latter is more likely based on the angles. I'd like to know whose design of sensor this is as it looks like an incorrect diagram. The approaches using diffraction appear to be more about dispersing the incident multi-spectrial light to different sensors rather than any sort of reflecting to a light dump - see https://www.cinema5d.com/the-future-of-image-sensor-technology-beyond-the-bayer-cfa/ 
 
+
 ### Components of a Computer - Output Devices
 
-#### Screens - LCD monitors
+#### Screens - LCD monitors (page 20)
 
-`LERROR` `kjw`: It says `Liquid Crystal display (LCD) monitors contains groups of red, green, blue diodes to form each pixel`. This looks wrong probably due to confusion/typo with diodes from the D in LED. TODO NOTE THIS ACTUALLY NEEDS ALTERNATION! COULD BE TFT CONFUSION.
-
-
-
-
+`LERROR` `kjw`: It says `Liquid Crystal display (LCD) monitors contains groups of red, green, blue diodes to form each pixel`. This looks wrong probably due to confusion/typo with diodes from the **D** in LE**D** or maybe the transistors which are part of the TFT? They cannot be diodes because a _requirement_ for LCD is to alternate the voltage across the electrodes. Also, the advantage list would also be better if the fourth item said "LEDs for back-lighting" rather than just "LEDs" to avoid any confusion. 
