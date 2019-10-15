@@ -68,10 +68,14 @@ Reminder for tags to use:
 
 `DEBATE` `kjw`: `which are 1200 dpi makes photorealistic prints impossible and best left to inkjet printers` strongly suggest dpi is responsible for lack problematic reproduction of photographs. Given that 300dpi dye sublimation printers did a good job, this is more likely to be due to the lack of mixing/diffusion of the CMYK toner dots on a laser and hence its failure to produce the required continuous colour range needed for photographs.
 
+### Components of a Computer - Storage Devices
+
+#### Virtual Storage (page 28)
+
+`DEBATE` `kjw`: `the operating system may copy the Word software and data to hard disk to free up RAM` - this is very unlikely for a modern o/s. The Word software (in terms of its code/text segment) would not have changed and it would be discarded from RAM and simply read back from the original disk location avoiding the superfluous write. Perhaps this is a simplification?
 
 ### Systems Software - Functions of an Operating System
 
 #### What is an operating System? (page 30)
 
 `DEBATE` `kjw`: uses the term `loader` - `boot loader` would be more specific and avoid confusion with [loader](https://en.wikipedia.org/wiki/Loader_(computing)) that loads executables and libraries into memory.
-
