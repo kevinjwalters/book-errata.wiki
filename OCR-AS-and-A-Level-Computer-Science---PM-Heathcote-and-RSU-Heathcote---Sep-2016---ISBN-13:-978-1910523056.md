@@ -86,3 +86,10 @@ Reminder for tags to use:
 #### Linkers and loaders (page 49)
 
 `LERROR` `kjw`: `Is is the job of the linker to put the appropriate machine addresses in all the external call and return instructions` - `call` makes sense, `return` does not as this as an instruction would not use an address even for the non-classical link register approach.
+
+
+### Introduction to SQL - Exchanging Data
+
+#### Example 1 (page 96)
+
+`DEBATE` `kjw`: There is a lot of use of dates which are delimited by `#` (hash) sign. This may not be standard SQL, perhaps this is MS Access only? (TODO - check this).
