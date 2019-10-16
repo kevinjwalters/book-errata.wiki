@@ -94,6 +94,12 @@ Reminder for tags to use:
 
 `DEBATE` `kjw`: There is a lot of use of dates which are delimited by `#` (hash) sign. This may not be standard SQL, perhaps this is MS Access only? (TODO - check this).
 
-### Introduction to SQL - Defining and Updating Tables Using SQL (page 103)
+### Introduction to SQL - Defining and Updating Tables Using SQL
+
+#### Example 2 (page 103)
+
+`LERROR` `kjw`: A table is created with a type of `CourseID CHARACTER(6)NOT NULL` - based on standard SQL (I think!) and types listed on page 101 this should be `CourseID CHAR(6) NOT NULL`.
+
+#### The SQL INSERT INTO statement (page 103)
 
 `LERROR` `kjw`: The INSERT statements for `Employee` tables repeatedly use `"1125"` (i.e. double quotes type this as compatible with a VARCHAR) for `EmpID` which is defined as an `INTEGER`.
