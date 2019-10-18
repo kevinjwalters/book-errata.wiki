@@ -13,6 +13,7 @@ Contact: **INSERT HERE**
 Reminder for tags to use:
 * `CERROR` - confirmed error
 * `LERROR` - unconfirmed error
+* `TERROR` - unconfirmed trivial error
 * `DEBATE` - debateable issue
 * `EXTRA` - information beyond GCE A level
 * `TTYPO` - trivial typos
@@ -79,6 +80,15 @@ Reminder for tags to use:
 
 `DEBATE` `kjw`: uses the term `loader` - `boot loader` would be more specific and avoid confusion with [loader](https://en.wikipedia.org/wiki/Loader_(computing)) that loads executables and libraries into memory.
 
+`TERROR` `kjw`: Two arrows are missing from the page table figure. The contrast/colour difference could be greater between the two groups of memory.
+
+#### Virtual memory (page 31)
+
+`DEBATE` `kjw`: `jobs` term is introduced without defining it. Process is used a few paragraphs before, why not stick with process? Is this a reference to IBM JCL style jobs? In Unix, jobs are a shell feature, the term used by at/batch/cron systems and more casually by a few other systems like printing. Windows introduced a job object in NT 5.0.
+
+#### Processor scheduling (page 32)
+
+`LERROR` `kjw`: Referring to the scheduler, `Of course, this is a much more complex task on a large multi-user network where many users may, for example, be accessing the same database or running different applications` - this doesn't make sense. The scheduler only runs on each computer and is indepedent from other schedulers regardless of whether they are connected to a network or not. Are there any (process-level) distributed schedulers in a non-research environment?
 
 ### Systems Software - Programming Language Translations
 
