@@ -90,6 +90,25 @@ Reminder for tags to use:
 
 `LERROR` `kjw`: Referring to the scheduler, `Of course, this is a much more complex task on a large multi-user network where many users may, for example, be accessing the same database or running different applications` - this doesn't make sense. The scheduler only runs on each computer and is indepedent from other schedulers regardless of whether they are connected to a network or not. Are there any (process-level) distributed schedulers in a non-research environment?
 
+#### Backing store management (page 34)
+
+`DEBATE` `kjw`: `Backing store` isn't really defined here. Most readers would know that files and applications are ultimately stored on some form of non-volatile (secondary) storage like disk or SSD but now backing store is introduced.
+
+### Systems Software - Types of operating system
+
+#### Distributed operating system (page 35)
+
+`LERROR` `kjw`: The is over-selling the capabilities of a `distributed operating system`. Do any operating systems come with features that will distribute an arbitrary job across a number of hosts? The sentence `Intranets, for example, may use a distributed system, in which the system is configured as a cluster of servers that share memory and tasks, providing more power than a single server resulting in better performance`. The most common clustered configurations have virtual IPs that can be migrated and they share disks in a crude, exclusive manner (perhaps VMS was less crude). What cluster software or o/s offers memory sharing across the network? There are middleware solutions close to this like offerings from GigaSpaces but these do not get used for basic Intranets.
+
+#### Operating systems used by mobile phones (page 36)
+
+`LERROR` `kjw`: Regarding the o/s for the radio side of things in smartphones: `These low-level system have a range of security vulernabilities permitting others to gain control over a mobile device` - that's an incredibly broad statement to be made in the present tense. I suspect this is a reference to the Broadcom Wi-Fi exploit (https://www.wired.com/story/broadpwn-wi-fi-vulnerability-ios-android/) from 2017 but maybe not if this book was written in 2016? Even if it's not, it's wrong to suggest that a small real-time o/s will always have vulnerbilities.
+
+#### BIOS (Basic Input Output System) (page 38)
+
+`LERROR` `kjw`: `BIOS is the program stored in EPROM (Erasable Programmable Read-Only Memory)` - EPROMS are the ones that need UV light to erase them, this is a relic from a brief period in the 80s (https://www.arlabs.com/bios_history.html).
+
+
 ### Systems Software - Programming Language Translations
 
 #### Linkers and loaders (page 49)
