@@ -8,7 +8,7 @@
 
 `ISBN-13: 978-1910523056`
 
-Contact: **INSERT HERE**
+Contact: support@pgonline.co.uk (word doc is preferred format)
 
 Official Errata: https://www.pgonline.co.uk/library/documents/ocr_h446_textbook_errata.pdf (all of these appear to be applied to the January 2019 reprint)
 
