@@ -117,6 +117,14 @@ Reminder for tags to use:
 
 `LERROR` `kjw`: `BIOS is the program stored in EPROM (Erasable Programmable Read-Only Memory)` - EPROMS are the ones that need UV light to erase them, this is a relic from a brief period in the 80s (https://www.arlabs.com/bios_history.html).
 
+### Systems Software - The Nature of Applications
+
+#### Open source vs close source (page 42)
+
+`LERROR` `kjw`: The fourth point about `Open Source software` is wrong, it states, `Any new software created from Open Source software must also be "open"` - there's confusion here over the subset of licenses which include a clause on copyleft (https://opensource.org/faq#copyleft).
+
+`LERROR` `kjw`: When referring to open source, `There isn't a commercial organisation behind the software` - this is not universally true. Some software houses release some/all of their products as open source and sell support and training, some may offer basic versions as open source and advanced features are commercial (e.g. MySQL), others may bundle software in some way (e.g. RedHat).
+
 
 ### Systems Software - Programming Language Translations
 
