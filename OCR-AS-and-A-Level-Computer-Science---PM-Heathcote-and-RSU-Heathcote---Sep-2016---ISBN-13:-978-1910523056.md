@@ -73,6 +73,12 @@ Reminder for tags to use:
 
 ### Components of a Computer - Storage Devices
 
+#### Hard disk (page 25)
+
+`EXTRA` `kjw`: Perhaps not part of syllabus, but it's a shame not to mention that the head movement is the slow part of the hard disk giving rise to interest in (average) seek time metrics. This is also a large part of the basis for preventing or removing fragmentation. Defragmentation on page 40 mentions `magnetic hard disk` but does not explicity address why it would be used there and why it would be pointless (and reduce lifetime) on an SSD.
+
+### Components of a Computer - Storage Devices
+
 #### Virtual Storage (page 28)
 
 `DEBATE` `kjw`: `the operating system may copy the Word software and data to hard disk to free up RAM` - this is very unlikely for a modern o/s. The Word software (in terms of its code/text segment) would not have changed and it would be discarded from RAM and simply read back from the original disk location avoiding the superfluous write. Perhaps this is a simplification?
