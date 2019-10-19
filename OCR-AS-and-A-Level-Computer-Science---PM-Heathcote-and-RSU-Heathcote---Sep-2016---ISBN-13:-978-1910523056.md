@@ -10,6 +10,8 @@
 
 Contact: **INSERT HERE**
 
+Official Errata: https://www.pgonline.co.uk/library/documents/ocr_h446_textbook_errata.pdf (all of these appear to be applied to the January 2019 reprint)
+
 Reminder for tags to use:
 * `CERROR` - confirmed error
 * `LERROR` - unconfirmed error
@@ -17,6 +19,7 @@ Reminder for tags to use:
 * `DEBATE` - debateable issue
 * `EXTRA` - information beyond GCE A level
 * `TTYPO` - trivial typos
+* `OERRATA` - from the official errata
 
 ### Components of a Computer - Processor Components - Exercise (page 6)
 
