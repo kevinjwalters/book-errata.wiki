@@ -33,7 +33,7 @@ Reminder for tags to use:
 
 #### Exercises (page 9)
 
-`EXTRA` `kjw`: Q2 the previous text combined with the code suggests this is an unusual machine with fixed size  instructions, a 16bit data bus, 8bit registers and an 8bit address bus. The Pentium is mentioned on the previous page and while its murky 8086 ancestry with _segment_ feature may not be covered by A level it is still capable of that ancient segment technique used to extend 16bit to 20bit addressing. And the Pentium Pro introduced [Physical Address Extension (PAE)](https://en.wikipedia.org/wiki/Physical_Address_Extension) to give a larger virtual address space.
+`EXTRA` `kjw`: Q2 the previous text combined with the code suggests this is an unusual machine with fixed size  instructions, a 16bit data bus, 8bit registers and an 8bit address bus. The Pentium is mentioned on the previous page and while its murky 8086 ancestry with _segment_ feature may not be covered by A level it is still capable of that [ancient segment technique](https://en.wikipedia.org/wiki/X86_memory_segmentation) used to extend 16bit to 20bit addressing. And the Pentium Pro introduced [Physical Address Extension (PAE)](https://en.wikipedia.org/wiki/Physical_Address_Extension) to give a larger virtual address space.
 
 ### Components of a Computer - Types of Processor
 
