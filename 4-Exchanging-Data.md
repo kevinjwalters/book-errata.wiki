@@ -26,14 +26,3 @@ Reminder for tags to use:
 #### The SQL INSERT INTO statement (page 103)
 
 `LERROR` `kjw`: The INSERT statements for `Employee` tables repeatedly use `"1125"` (i.e. double quotes type this as compatible with a VARCHAR) for `EmpID` which is defined as an `INTEGER`.
-
-
-### Boolean Algebra - Adders and D-type Flip-Flops
-
-#### D-type flip-flops (page 239)
-
-`DEBATE` `kjw`: Claim that D-types are always positive edge triggered - is this true?
-
-#### The use of a D type flip flop as a memory unit (page 240)
-
-`LERROR` `kjw`: In the example and question the D signal is _changing often as the clock rises_ which will give an unpredcitable Q output for rising edge triggered D type. The D signal must be setup and be stable when the clock rises. The diagrams might benefit from some analogue reality with slew rates and noise depending on what the authors want to convey. On a trivial note, there is some inconsistency in hypenation of flip-flop.
