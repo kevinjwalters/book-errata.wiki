@@ -21,6 +21,21 @@ Reminder for tags to use:
 * `TTYPO` - trivial typos
 * `OERRATA` - from the official errata
 
+### Sections
+
+* [[1 Components of a Computer]]
+* [[2 Systems Software]]
+* [[3 Software Development]]
+* [[4 Exchanging Data]]
+* [[5 Networks and Web Technologies]]
+* [[6 Data Types]]
+* [[7 Data Structures]]
+* [[8 Boolean Algebra]]
+* [[9 Legal, Moral, Ethical and Cultural Issues]]
+* [[10 Computational Thinking]]
+* [[11 Programming Techniques]]
+* [[12 Algorithms]]
+
 ### Components of a Computer - Processor Components - Exercise (page 6)
 
 `DEBATE` `kjw`: Question 2.i says `Memory unit` - this has _not_ been defined, emphasis on use of `unit`. Control unit has been defined.
