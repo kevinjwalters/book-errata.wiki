@@ -75,3 +75,7 @@ Reminder for tags to use:
 `DEBATE` `kjw`: `A relocating loader can load the object code anywhere in memory, provided the programmer has used no absolute addresses and the object code is in relocatable format`. This is confusing for A level, the case of a programmer in a high or mid-level language setting a pointer to a particular address in memory is exceptionally rare for application programming and in many cases would be strange/poor programming practise. And for referring to memory-apped hardware, relocation isn't relevant.
 
 Is is the job of the linker to put the appropriate machine addresses in all the external call and return instructions` - `call` makes sense, `return` does not as this as an instruction would not use an address even for the non-classical link register approach.
+
+#### Advantages of library routines
+
+`LERROR` `kjw`: It's misleading to state libraries are `error-free` particularly given the audience of the book.
