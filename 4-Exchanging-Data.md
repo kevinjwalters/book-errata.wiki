@@ -13,6 +13,10 @@ Reminder for tags to use:
 
 ### Introduction to SQL - Exchanging Data
 
+#### Asymmetric (public key) encryption (page 79)
+
+`DEBTATE` `kjw`: The previous section mentions the challenges of key distribution with symmetric shared keys and implies that asymmetric offers a solution to this. There's nothing in the asymmetric section which explains how the public key is distributed other than starting it is `made public`. The diagram shows distribution of the public key with an orange, curved, dotted line but does not explain how a man in the middle attack would be dealt with.
+
 #### Example 1 (page 96)
 
 `DEBATE` `kjw`: There is a lot of use of dates which are delimited by `#` (hash) sign. This may not be standard SQL, perhaps this is MS Access only? (TODO - check this).
