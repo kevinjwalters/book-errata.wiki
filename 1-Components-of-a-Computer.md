@@ -59,7 +59,7 @@ Reminder for tags to use:
 
 #### Laser Printers (page 21)
 
-`DEBATE` `kjw`: `which are 1200 dpi makes photorealistic prints impossible and best left to inkjet printers` strongly suggest dpi is responsible for lack problematic reproduction of photographs. Given that 300dpi dye sublimation printers did a good job, this is more likely to be due to the lack of mixing/diffusion of the CMYK toner dots on a laser and hence its failure to produce the required continuous colour range needed for photographs.
+`DEBATE` `kjw`: `which are 1200 dpi makes photorealistic prints impossible and best left to inkjet printers` strongly suggests that dpi value is responsible for problematic reproduction of photographs. Given that 300dpi dye sublimation printers did a good job, this is more likely to be due to the lack of mixing/diffusion of the CMYK toner dots on a laser and hence its failure to produce the required continuous colour range needed to reproduce photographs well.
 
 ### Components of a Computer - Storage Devices
 
