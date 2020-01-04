@@ -19,7 +19,7 @@ Reminder for tags to use:
 
 #### Words and word size - Address bus (page 8)
 
-`DEBATE` `kjw`: This may just be a simplification but the addresses can be at word / bus width resolution, e.g. a 32bit wide data and address bus could address 16GiB if memory operations were limited to word-aligned writes/reads.
+`DEBATE` `kjw`: This may just be a simplification but the addresses can be at word / bus width resolution, e.g. a 32bit wide data and address bus could address 16GiB if memory operations were limited to 32bit word-aligned writes/reads.
 
 #### Exercises (page 9)
 
