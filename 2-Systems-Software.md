@@ -43,7 +43,7 @@ Reminder for tags to use:
 
 #### BIOS (Basic Input Output System) (page 38)
 
-`LERROR` `kjw`: `BIOS is the program stored in EPROM (Erasable Programmable Read-Only Memory)` - EPROMS are the ones that need UV light to erase them, this is a relic from a brief period in the 80s (https://www.arlabs.com/bios_history.html).
+`LERROR` `kjw`: `BIOS is the program stored in EPROM (Erasable Programmable Read-Only Memory)` - EPROMS are the ones that need UV light to erase them, this is a relic from a brief period in the 80s (https://www.arlabs.com/bios_history.html) and these are highly unlikely to be found in any PC in use.
 
 ### Systems Software - The Nature of Applications
 
